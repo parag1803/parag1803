@@ -1,20 +1,16 @@
 # Hey, I'm Parag Girsawale 👋
 
-\<p align="center">
-&#x20; \<img src="[https://i.redd.it/n8agw6z2smyb1.gif](https://i.redd.it/n8agw6z2smyb1.gif)" width="100%" />
-\</p>
+<p align="center">
+  <img src="https://i.redd.it/n8agw6z2smyb1.gif" width="100%" />
+</p>
 
-\<div align="center">
+<div align="center">
 
-### Software Engineer | AI Systems Engineer | Backend & Distributed Systems | Java • Golang | Devops
+### Software Engineer | AI Systems Engineer | Backend & Distributed Systems | Java • Golang | DevOps
 
 📍 Pune, Maharashtra, India
 
-
-\
-
-
-\</div>
+</div>
 
 ---
 
@@ -78,9 +74,6 @@ Bachelor of Technology – Electronics & Telecommunications
 
 ---
 
-
----
-
 ## 🤖 AI Systems Engineering – Areas of Interest
 
 - **Agentic AI:** Autonomous agents, multi-agent orchestration, planning, reasoning, and tool execution.
@@ -101,14 +94,14 @@ Bachelor of Technology – Electronics & Telecommunications
 
 ## 📊 GitHub Statistics
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api?username=parag1803&show_icons=true&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api?username=parag1803\&show_icons=true\&theme=tokyonight\&hide_border=true)" height="165" />
-&#x20; \<img src="[https://github-readme-streak-stats.herokuapp.com/?user=parag1803&theme=tokyonight&hide_border=true](https://github-readme-streak-stats.herokuapp.com/?user=parag1803\&theme=tokyonight\&hide_border=true)" height="165" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api?username=parag1803&show_icons=true&theme=tokyonight&hide_border=true" height="165" />
+  <img src="https://streak-stats.demolab.com/?user=parag1803&theme=tokyonight&hide_border=true" height="165" />
+</p>
 
-\<p align="center">
-&#x20; \<img src="[https://github-readme-stats.vercel.app/api/top-langs/?username=parag1803&layout=compact&theme=tokyonight&hide_border=true](https://github-readme-stats.vercel.app/api/top-langs/?username=parag1803\&layout=compact\&theme=tokyonight\&hide_border=true)" />
-\</p>
+<p align="center">
+  <img src="https://github-readme-stats.vercel.app/api/top-langs/?username=parag1803&layout=compact&theme=tokyonight&hide_border=true" />
+</p>
 
 ---
 
@@ -117,5 +110,3 @@ Bachelor of Technology – Electronics & Telecommunications
 I'm always interested in discussing backend engineering, distributed systems, AI infrastructure, agentic AI, and interesting software projects.
 
 **Feel free to connect or collaborate!**
-
-\</div>
